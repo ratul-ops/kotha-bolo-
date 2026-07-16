@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Page</title>
+</head>
+<body>
+  <h2>কুইজ শুরু!</h2>
+  <p id="userInfo"></p>
+
+  <script>
+    // URL থেকে ডেটা পড়া
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get("name");
+    const age = params.get("age");
+
+    document.getElementById("userInfo").innerText =
+      `তোমার নাম: ${name}, বয়স: ${age}`;
+  </script>
+</body>
+</html>
